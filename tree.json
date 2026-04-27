@@ -1,0 +1,220 @@
+{
+  "start": "q1",
+  "nodes": {
+
+    "q1": {
+      "type": "question",
+      "text": "What is your current emotional state?",
+      "options": {
+        "Stressed": "q2",
+        "Neutral": "q2",
+        "Motivated": "q2"
+      }
+    },
+
+    "q2": {
+      "type": "question",
+      "text": "What is your main priority today?",
+      "options": {
+        "Study": "q3",
+        "Work": "q3",
+        "Rest": "q3"
+      }
+    },
+
+    "q3": {
+      "type": "question",
+      "text": "Do you have urgent deadlines?",
+      "options": {
+        "Yes": "d1",
+        "No": "d2"
+      }
+    },
+
+    "d1": {
+      "type": "decision",
+      "text": "Urgency detected",
+      "next": "r1"
+    },
+
+    "d2": {
+      "type": "decision",
+      "text": "No urgency",
+      "next": "r2"
+    },
+
+    "r1": {
+      "type": "reflection",
+      "text": "You are under pressure. Focus on urgent tasks first.",
+      "next": "b1"
+    },
+
+    "r2": {
+      "type": "reflection",
+      "text": "You have flexibility. Plan your time wisely.",
+      "next": "b1"
+    },
+
+    "b1": {
+      "type": "bridge",
+      "text": "Moving to productivity analysis",
+      "next": "q4"
+    },
+
+    "q4": {
+      "type": "question",
+      "text": "How many hours have you worked today?",
+      "options": {
+        "0-2": "d3",
+        "3-5": "d4",
+        "6+": "d5"
+      }
+    },
+
+    "d3": {
+      "type": "decision",
+      "text": "Low productivity",
+      "next": "r3"
+    },
+
+    "d4": {
+      "type": "decision",
+      "text": "Moderate productivity",
+      "next": "r4"
+    },
+
+    "d5": {
+      "type": "decision",
+      "text": "High productivity",
+      "next": "r5"
+    },
+
+    "r3": {
+      "type": "reflection",
+      "text": "You should increase focus and reduce distractions.",
+      "next": "b2"
+    },
+
+    "r4": {
+      "type": "reflection",
+      "text": "You are doing okay, but can improve further.",
+      "next": "b2"
+    },
+
+    "r5": {
+      "type": "reflection",
+      "text": "Great job! Maintain your productivity.",
+      "next": "b2"
+    },
+
+    "b2": {
+      "type": "bridge",
+      "text": "Moving to mindset evaluation",
+      "next": "q5"
+    },
+
+    "q5": {
+      "type": "question",
+      "text": "What is your mindset right now?",
+      "options": {
+        "Negative": "d6",
+        "Neutral": "d7",
+        "Positive": "d8"
+      }
+    },
+
+    "d6": {
+      "type": "decision",
+      "text": "Negative mindset",
+      "next": "r6"
+    },
+
+    "d7": {
+      "type": "decision",
+      "text": "Neutral mindset",
+      "next": "r7"
+    },
+
+    "d8": {
+      "type": "decision",
+      "text": "Positive mindset",
+      "next": "r8"
+    },
+
+    "r6": {
+      "type": "reflection",
+      "text": "Try reframing your thoughts and focus on solutions.",
+      "next": "b3"
+    },
+
+    "r7": {
+      "type": "reflection",
+      "text": "Stay consistent and keep progressing.",
+      "next": "b3"
+    },
+
+    "r8": {
+      "type": "reflection",
+      "text": "Keep your positive energy going!",
+      "next": "b3"
+    },
+
+    "b3": {
+      "type": "bridge",
+      "text": "Moving to habit evaluation",
+      "next": "q6"
+    },
+
+    "q6": {
+      "type": "question",
+      "text": "Did you follow your daily routine?",
+      "options": {
+        "Yes": "d9",
+        "Partially": "d10",
+        "No": "d11"
+      }
+    },
+
+    "d9": {
+      "type": "decision",
+      "text": "Strong discipline",
+      "next": "r9"
+    },
+
+    "d10": {
+      "type": "decision",
+      "text": "Partial discipline",
+      "next": "r10"
+    },
+
+    "d11": {
+      "type": "decision",
+      "text": "Lack of discipline",
+      "next": "r11"
+    },
+
+    "r9": {
+      "type": "reflection",
+      "text": "Your discipline is strong. Keep it consistent.",
+      "next": "summary"
+    },
+
+    "r10": {
+      "type": "reflection",
+      "text": "You need more consistency in your routine.",
+      "next": "summary"
+    },
+
+    "r11": {
+      "type": "reflection",
+      "text": "Start building small habits to improve discipline.",
+      "next": "summary"
+    },
+
+    "summary": {
+      "type": "summary",
+      "text": "Your reflection shows how your emotions, productivity, mindset, and habits affect your daily performance."
+    }
+
+  }
+}
